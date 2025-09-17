@@ -25,10 +25,10 @@ It allows users to securely store, update, and manage their passwords in one pla
 ## 📸 Screenshots
 
 ### 🏠 Home Page
-![Home Screenshot](.//public/Home.png)
+![Home Page](frontend/public/Home.png)
 
 ### 🔑 Passwords Page
-![Last Screenshot](.//public/Last.png)
+![Last Page](frontend/public/Last.png)
 
 ---
 
